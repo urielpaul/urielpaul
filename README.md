@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Uriel
+# Hi, I'm Uriel
 
 **.NET Developer | C# · ASP.NET Core · Entity Framework Core · PostgreSQL**
 
@@ -10,7 +10,7 @@ I also work with React, Next.js, TypeScript, Docker and CI/CD, and explore other
 
 ---
 
-# 🚀 What I Work With
+# What I Work With
 
 - Backend development with **C# and ASP.NET Core**
 - REST APIs and application architecture
@@ -21,7 +21,7 @@ I also work with React, Next.js, TypeScript, Docker and CI/CD, and explore other
 
 ---
 
-# 🧠 Featured Projects
+# Featured Projects
 
 ### [Reservation Platform](https://github.com/uri157/reservation-platform)
 
@@ -47,7 +47,7 @@ Real-time market data platform built with a **C++ REST/WebSocket backend**, Duck
 
 ---
 
-# 💻 Tech Stack
+# Tech Stack
 
 ### .NET / Backend
 
