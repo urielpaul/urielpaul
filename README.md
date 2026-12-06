@@ -1,27 +1,52 @@
 # Hi, I'm Uriel
 
-**.NET Developer | C# · ASP.NET Core · Entity Framework Core · PostgreSQL**
+**Co-Founder at Nodo | Software Engineering, Backend & SaaS Development**
 
-I'm an Information Systems Engineering student focused on backend development with **C# and .NET**.
+I'm an Information Systems Engineering student, software developer and Co-Founder & Managing Director of [Nodo](https://nodoonline.com), an Argentine software engineering and digital product development company.
 
-I have hands-on experience building and maintaining production software, including a reservation management platform developed with **.NET 8, ASP.NET Core, Entity Framework Core, PostgreSQL and WebSockets**.
+I combine hands-on software development with technical leadership, product strategy and business development.
 
-I also work with React, Next.js, TypeScript, Docker and CI/CD, and explore other areas such as systems programming and infrastructure tooling through personal and open-source projects.
+My technical background is primarily focused on backend systems, application architecture, databases and infrastructure, with experience building, deploying and maintaining production software.
 
----
-
-# What I Work With
-
-- Backend development with **C# and ASP.NET Core**
-- REST APIs and application architecture
-- Entity Framework Core and PostgreSQL
-- Authentication, authorization and WebSockets
-- Dockerized applications and CI/CD
-- React / Next.js frontends when needed
+I also explore systems programming, infrastructure tooling and automation through personal and open-source projects.
 
 ---
 
-# Featured Projects
+## Nodo
+
+At [Nodo](https://nodoonline.com), we design, develop and operate software products tailored to real business needs.
+
+Our work covers the entire software lifecycle, from architecture and development to deployment, infrastructure, maintenance and continuous product evolution.
+
+### [Hospeda](https://hospeda.nodoonline.com)
+
+A multi-tenant SaaS platform for hospitality businesses, integrating:
+
+- Property and reservation management
+- Custom websites and direct booking engines
+- Automated payment processing
+- Real-time operational coordination
+- Third-party system integrations
+
+🌐 [nodoonline.com](https://nodoonline.com)
+ 
+🌐 [hospeda.nodoonline.com](https://hospeda.nodoonline.com)
+
+---
+
+## Areas of Focus
+
+- Software engineering and application architecture
+- Backend development and REST APIs
+- Multi-tenant SaaS platforms
+- Relational databases and data persistence
+- Authentication, authorization and real-time systems
+- Infrastructure, deployment automation and CI/CD
+- Product development and system integrations
+
+---
+
+## Featured Projects
 
 ### [Reservation Platform](https://github.com/uri157/reservation-platform)
 
@@ -47,9 +72,9 @@ Real-time market data platform built with a **C++ REST/WebSocket backend**, Duck
 
 ---
 
-# Tech Stack
+## Tech Stack
 
-### .NET / Backend
+### Backend
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
@@ -70,6 +95,7 @@ Real-time market data platform built with a **C++ REST/WebSocket backend**, Duck
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 
 ### Additional Technologies
 
@@ -77,3 +103,10 @@ Real-time market data platform built with a **C++ REST/WebSocket backend**, Duck
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/urielpaul/)
+[![Nodo](https://img.shields.io/badge/Nodo-nodoonline.com-D4FA70?style=for-the-badge&logoColor=black)](https://nodoonline.com)
